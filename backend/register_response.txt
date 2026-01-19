@@ -1,0 +1,2 @@
+STATUS: 201
+BODY: {"email":"test1768847939878@example.com","password_hash":"$2b$10$yugqj7RS9Uj7xfcYfN9jsenKXfg0F6KMAGWpwa.WRAkaCFOO30qWi","full_name":"Test User","role":"owner","phone":null,"metadata":null,"id":"57d38f80-4aa7-4655-991e-7d048e6b534e","created_at":"2026-01-19T18:39:00.000Z","updated_at":"2026-01-19T18:39:00.000Z"}

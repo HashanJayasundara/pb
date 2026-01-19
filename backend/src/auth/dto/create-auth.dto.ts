@@ -1,0 +1,14 @@
+import { IsString, IsEmail, MinLength, IsNotEmpty } from 'class-validator';
+
+export class CreateAuthDto {
+    @IsEmail()
+    email: string;
+
+    @IsString()
+    @MinLength(6)
+    password: string;
+
+    @IsString()
+    @IsNotEmpty()
+    full_name: string;
+}

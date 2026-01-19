@@ -1,0 +1,70 @@
+node : [31m[Nest] 8432  - 
+[39m01/19/2026, 11:51:13 
+PM [31m  ERROR[39m 
+[38;5;3m[NestApplication] 
+[39m[31mError: listen 
+EADDRINUSE: address 
+already in use 
+:::3000[39m[38;5;3m 
++4ms[39m
+At line:1 char:1
++ node dist/main.js > 
+out.log 2> err.log
++ ~~~~~~~~~~~~~~~~~~~~~~~~~
+~~~~~~~~~~~~~
+    + CategoryInfo         
+     : NotSpecified: ([3  
+  1m[Nest] 843...;5;3m +   
+ 4ms[39m:String) [], R    
+emoteException
+    + FullyQualifiedErrorI 
+   d : NativeCommandError
+ 
+node:net:1912
+    const ex = new UVExcept
+ionWithHostPort(err, 
+'listen', address, port);
+               ^
+
+Error: listen EADDRINUSE: 
+address already in use 
+:::3000
+    at 
+Server.setupListenHandle 
+[as _listen2] 
+(node:net:1912:16)
+    at listenInCluster 
+(node:net:1969:12)
+    at Server.listen 
+(node:net:2074:7)
+    at 
+ExpressAdapter.listen (C:\A
+ntigravity_Projects\POSSyst
+em\backend\node_modules\@ne
+stjs\platform-express\adapt
+ers\express-adapter.js:95:3
+2)
+    at C:\Antigravity_Proje
+cts\POSSystem\backend\node_
+modules\@nestjs\core\nest-a
+pplication.js:183:30
+    at new Promise 
+(<anonymous>)
+    at 
+NestApplication.listen (C:\
+Antigravity_Projects\POSSys
+tem\backend\node_modules\@n
+estjs\core\nest-application
+.js:173:16)
+    at async bootstrap (C:\
+Antigravity_Projects\POSSys
+tem\backend\dist\main.js:10
+:5) {
+  code: 'EADDRINUSE',
+  errno: -4091,
+  syscall: 'listen',
+  address: '::',
+  port: 3000
+}
+
+Node.js v22.12.0
